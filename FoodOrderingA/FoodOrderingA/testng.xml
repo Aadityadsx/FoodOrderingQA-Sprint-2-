@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="Food Ordering Test Suite">
+
+    <test name="Food Ordering Tests">
+
+        <classes>
+
+            <class name="com.food.tests.HomePageTest"/>
+            <class name="com.food.tests.FoodMenuTest"/>
+            <class name="com.food.tests.AddToCartTest"/>
+            <class name="com.food.tests.CustomerDetailsTest"/>
+            <class name="com.food.tests.BookingValidationTest"/>
+            <class name="com.food.tests.BookingEndToEndTest"/>
+
+        </classes>
+
+    </test>
+
+</suite>
