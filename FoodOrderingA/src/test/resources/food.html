@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Food Ordering System</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Food Ordering System</h1>
+
+<h2 id="restaurant">Food Paradise Restaurant</h2>
+<h2>Food Menu</h2>
+
+<h3>Pizza - ₹200</h3>
+<button id="pizza" onclick="addFood(200)">
+    Add Pizza
+</button>
+
+<h3>Burger - ₹100</h3>
+<button id="burger" onclick="addFood(100)">
+    Add Burger
+</button>
+
+<h3>Sandwich - ₹80</h3>
+<button id="sandwich" onclick="addFood(80)">
+    Add Sandwich
+</button>
+
+<h2>Shopping Cart</h2>
+
+<p id="cartCount">Cart Items: 0</p>
+<p id="total">Total: 0</p>
+
+<script>
+let count = 0;
+let total = 0;
+
+function addFood(price) {
+
+    count++;
+    total = total + price;
+
+    document.getElementById("cartCount").innerText =
+        "Cart Items: " + count;
+
+    document.getElementById("total").innerText =
+        "Total: " + total;
+}
+</script>
+
+<h2>Customer Details</h2>
+
+<label>Name:</label>
+<input type="text" id="name" placeholder="Enter your name">
+
+<br><br>
+
+<label>Email:</label>
+<input type="email" id="email" placeholder="Enter your email">
+
+<br><br>
+
+<label>Phone:</label>
+<input type="text" id="phone" placeholder="Enter your phone">
+
+<br><br>
+
+<button id="submit">Submit</button>
+<p id="message"></p>
+
+<script>
+document.getElementById("submit").onclick = function() {
+
+    let name = document.getElementById("name").value;
+
+    if (name == "") {
+        document.getElementById("message").innerText =
+            "Please enter your name";
+    } else {
+        document.getElementById("message").innerText =
+            "Details submitted successfully";
+    }
+};
+</script>
+
+</body>
+</html>
